@@ -51,19 +51,24 @@ window.BIO_CONFIG = {
       highlight: true
     },
 
-    // 2. Nhóm dropdown BrotX Optimizer (từ V10 mới nhất đến V2)
+    // 2. Nhóm dropdown BrotX Optimizer (từ V11 mới nhất đến V2)
     {
       title: "BrotX Optimizer",
-      subtitle: "Tối ưu Android không root (Chọn bản V2 – V10)",
+      subtitle: "Tối ưu Android không root (Chọn bản V2 – V11)",
       icon: "assets/brotx.png",
-      badge: "V10 Mới Nhất",
+      badge: "V11 Mới Nhất",
       children: [
         {
-          title: "BrotX v10 (Mới Nhất)",
-          subtitle: "78 cờ · Sửa Vulkan & Live Caption · 5 cờ mới",
-          url: "https://link.osteup.io.vn/brotx-v10",
+          title: "BrotX v11 (Mới Nhất)",
+          subtitle: "87 cờ · 9 cờ mới AOSP/Samsung/Xiaomi · Bảo mật Release",
+          url: "https://link.osteup.io.vn/brotx-v11",
           badge: "Mới Nhất",
           highlight: true
+        },
+        {
+          title: "BrotX v10",
+          subtitle: "78 cờ · Sửa Vulkan & Live Caption · 5 cờ mới",
+          url: "https://link.osteup.io.vn/brotx-v10"
         },
         {
           title: "BrotX v9",
