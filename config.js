@@ -51,66 +51,13 @@ window.BIO_CONFIG = {
       highlight: true
     },
 
-    // 2. Nhóm dropdown BrotX Optimizer (từ V11 mới nhất đến V2)
+    // 2. BrotX Optimizer (chuyển hướng thẳng sang trang web osteup.com)
     {
       title: "BrotX Optimizer",
-      subtitle: "Tối ưu Android không root (Chọn bản V2 – V11)",
+      subtitle: "V11 mới nhất (87 cờ) & kho bản cũ V1–V10 tại osteup.com",
+      url: "https://osteup.com/brotx-optimizer-toi-uu-android-khong-root-qua-shizuku-adb#tai-brotx-optimizer-v11",
       icon: "assets/brotx.png",
-      badge: "V11 Mới Nhất",
-      children: [
-        {
-          title: "BrotX v11 (Mới Nhất)",
-          subtitle: "87 cờ · 9 cờ mới AOSP/Samsung/Xiaomi · Bảo mật Release",
-          url: "https://link.osteup.io.vn/brotx-v11",
-          badge: "Mới Nhất",
-          highlight: true
-        },
-        {
-          title: "BrotX v10",
-          subtitle: "78 cờ · Sửa Vulkan & Live Caption · 5 cờ mới",
-          url: "https://link.osteup.io.vn/brotx-v10"
-        },
-        {
-          title: "BrotX v9",
-          subtitle: "73 cờ · Chạy độc lập · Tắt AI nền & Giãn GPS",
-          url: "https://link.osteup.io.vn/brotx-v9"
-        },
-        {
-          title: "BrotX v8",
-          subtitle: "64 cờ · Speed Mode QoS · Tắt App Standby",
-          url: "https://link.osteup.io.vn/1e03c104"
-        },
-        {
-          title: "BrotX v7",
-          subtitle: "58 cờ · ANGLE Vulkan · Quét 144Hz",
-          url: "https://link.osteup.io.vn/f1b07182"
-        },
-        {
-          title: "BrotX v6",
-          subtitle: "52 cờ · GPU Game Driver · Bypass RAM Plus",
-          url: "https://link.osteup.io.vn/c01c40b6"
-        },
-        {
-          title: "BrotX v5",
-          subtitle: "50 cờ · Shizuku IPC · Room Snapshot",
-          url: "https://link.osteup.io.vn/b83a7e26"
-        },
-        {
-          title: "BrotX v4",
-          subtitle: "Phiên bản V4 ổn định",
-          url: "https://link.osteup.io.vn/ff42a06b"
-        },
-        {
-          title: "BrotX v3",
-          subtitle: "Phiên bản V3",
-          url: "https://link.osteup.io.vn/5d908b4a"
-        },
-        {
-          title: "BrotX v2",
-          subtitle: "Phiên bản V2 khởi nguyên",
-          url: "https://link.osteup.io.vn/4c7447c1"
-        }
-      ]
+      badge: "V11 Mới Nhất"
     },
 
     // 3. Ứng dụng Osteboss
